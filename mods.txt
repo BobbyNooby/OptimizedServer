@@ -43,3 +43,7 @@ modrinth:voxy-server-side
 
 # Access
 modrinth:easywhitelist
+
+# World generation
+modrinth:tectonic
+modrinth:lithostitched
