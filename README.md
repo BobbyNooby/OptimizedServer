@@ -8,12 +8,13 @@ JDK, the Fabric libraries and the world are all gitignored and regenerated/fetch
 
 ## Variants
 
-`main` keeps vanilla world generation. Each other branch is `main` plus a set of content mods, so
-you pick the world you want by cloning that branch.
+`main` has every content mod below at once. Each other branch is the base set (performance, voice,
+Voxy LOD, whitelist, skins, Discord) plus one group of content mods, so you can clone just the world
+you want.
 
-| Branch | Adds |
+| Branch | Adds to the base set |
 |---|---|
-| `main` | Optimization mods, voice chat, Voxy LOD, whitelist. Vanilla worldgen |
+| `main` | Everything below: Terralith, Tectonic, Biomes O' Plenty, Incendium, Nullscape and the structure mods |
 | `worldgen/terralith` | [Terralith](https://modrinth.com/project/terralith): new overworld biomes |
 | `worldgen/tectonic` | [Tectonic](https://modrinth.com/project/tectonic): bigger mountains and terrain shapes |
 | `worldgen/terralith-tectonic` | Terralith biomes on Tectonic terrain. Tectonic's built-in Terralith support adds calderas and volcanoes |
@@ -38,6 +39,7 @@ git clone -b worldgen/terralith https://github.com/BobbyNooby/OptimizedServer.gi
 | Rendering | Voxy server side (LOD for Voxy clients) |
 | Access | EasyWhitelist, SkinRestorer (skins in offline mode) |
 | Chat | Discord-MC-Chat (Discord bridge, beta; add your bot token to its config) |
+| Content | Terralith, Tectonic, Biomes O' Plenty, Incendium, Nullscape, Dungeons and Taverns, Towns and Towers, Explorify |
 
 The full list, with dependencies, is in `mods.txt`.
 
