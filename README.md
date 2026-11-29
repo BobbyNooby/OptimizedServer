@@ -14,11 +14,11 @@ you want.
 
 | Branch | Adds to the base set |
 |---|---|
-| `main` | Everything below: Terralith, Tectonic, Biomes O' Plenty, Incendium, Nullscape and the structure mods |
+| `main` | Everything below except Biomes O' Plenty (it has to be installed on every client too): Terralith, Tectonic, Incendium, Nullscape and the structure mods |
 | `worldgen/terralith` | [Terralith](https://modrinth.com/project/terralith): new overworld biomes |
 | `worldgen/tectonic` | [Tectonic](https://modrinth.com/project/tectonic): bigger mountains and terrain shapes |
 | `worldgen/terralith-tectonic` | Terralith biomes on Tectonic terrain. Tectonic's built-in Terralith support adds calderas and volcanoes |
-| `worldgen/biomes-o-plenty` | [Biomes O' Plenty](https://modrinth.com/project/biomes-o-plenty) (beta) |
+| `worldgen/biomes-o-plenty` | [Biomes O' Plenty](https://modrinth.com/project/biomes-o-plenty) (beta). Players need it on their client too, with TerraBlender and GlitchCore |
 | `dimensions` | [Incendium](https://modrinth.com/project/incendium) (Nether, alpha) and [Nullscape](https://modrinth.com/project/nullscape) (End) |
 | `structures` | [Dungeons and Taverns](https://modrinth.com/project/dungeons-and-taverns), [Towns and Towers](https://modrinth.com/project/towns-and-towers), [Explorify](https://modrinth.com/project/explorify) |
 
@@ -39,7 +39,7 @@ git clone -b worldgen/terralith https://github.com/BobbyNooby/OptimizedServer.gi
 | Rendering | Voxy server side (LOD for Voxy clients) |
 | Access | EasyWhitelist, SkinRestorer (skins in offline mode) |
 | Chat | Discord-MC-Chat (Discord bridge, beta; add your bot token to its config) |
-| Content | Terralith, Tectonic, Biomes O' Plenty, Incendium, Nullscape, Dungeons and Taverns, Towns and Towers, Explorify |
+| Content | Terralith, Tectonic, Incendium, Nullscape, Dungeons and Taverns, Towns and Towers, Explorify |
 
 The full list, with dependencies, is in `mods.txt`.
 
