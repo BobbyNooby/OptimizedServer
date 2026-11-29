@@ -32,6 +32,12 @@ modrinth:simple-voice-chat
 modrinth:sound-physics-remastered
 modrinth:voice-chat-interaction
 
+# Skins for offline-mode players
+modrinth:skinrestorer
+
+# Chat bridge (bot token goes in its config, never in git)
+modrinth:discord-mc-chat
+
 # Rendering / LOD
 modrinth:voxy-server-side
 

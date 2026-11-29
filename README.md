@@ -36,7 +36,8 @@ git clone -b worldgen/terralith https://github.com/BobbyNooby/OptimizedServer.gi
 | World tools | Chunky (pregeneration) |
 | Voice | Simple Voice Chat, Sound Physics Remastered, Voice Chat Interaction |
 | Rendering | Voxy server side (LOD for Voxy clients) |
-| Access | EasyWhitelist |
+| Access | EasyWhitelist, SkinRestorer (skins in offline mode) |
+| Chat | Discord-MC-Chat (Discord bridge, beta; add your bot token to its config) |
 
 The full list, with dependencies, is in `mods.txt`.
 
