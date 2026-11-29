@@ -29,3 +29,6 @@ ops.json
 whitelist.json
 crash-reports/
 config/
+
+# Created by a mod at runtime
+.lss/
