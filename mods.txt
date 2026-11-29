@@ -43,3 +43,7 @@ modrinth:voxy-server-side
 
 # Access
 modrinth:easywhitelist
+
+# Dimensions
+modrinth:incendium
+modrinth:nullscape
