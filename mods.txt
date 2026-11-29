@@ -49,3 +49,6 @@ modrinth:terralith
 # 3.1 betas mark Terralith as incompatible; 3.0.x is the stable line
 modrinth:tectonic@3.0.32-fabric-26.3
 modrinth:lithostitched
+modrinth:biomes-o-plenty
+modrinth:terrablender
+modrinth:glitchcore
