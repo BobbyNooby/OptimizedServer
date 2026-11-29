@@ -43,3 +43,8 @@ modrinth:voxy-server-side
 
 # Access
 modrinth:easywhitelist
+
+# World generation
+modrinth:biomes-o-plenty
+modrinth:terrablender
+modrinth:glitchcore
