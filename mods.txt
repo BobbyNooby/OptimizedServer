@@ -43,3 +43,9 @@ modrinth:voxy-server-side
 
 # Access
 modrinth:easywhitelist
+
+# Structures
+modrinth:dungeons-and-taverns
+modrinth:towns-and-towers
+modrinth:explorify
+modrinth:cristel-lib
