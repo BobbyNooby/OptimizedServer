@@ -8,7 +8,7 @@ JDK, the Fabric libraries and the world are all gitignored and regenerated/fetch
 
 ## Variants
 
-`main` has every content mod below at once. Each other branch is the base set (performance, voice,
+`main` has every server-side content mod below at once. Each other branch is the base set (performance, voice,
 Voxy LOD, whitelist, skins, Discord) plus one group of content mods, so you can clone just the world
 you want.
 
