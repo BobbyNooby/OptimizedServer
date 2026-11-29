@@ -52,3 +52,7 @@ modrinth:lithostitched
 modrinth:biomes-o-plenty
 modrinth:terrablender
 modrinth:glitchcore
+
+# Dimensions
+modrinth:incendium
+modrinth:nullscape
