@@ -15,8 +15,7 @@ you pick the world you want by cloning that branch.
 |---|---|
 | `main` | Optimization mods, voice chat, Voxy LOD, whitelist. Vanilla worldgen |
 | `worldgen/terralith` | [Terralith](https://modrinth.com/project/terralith): new overworld biomes |
-| `worldgen/tectonic` | [Tectonic](https://modrinth.com/project/tectonic): bigger mountains and terrain shapes (beta) |
-| `worldgen/terralith-tectonic` | Terralith and Tectonic together |
+| `worldgen/tectonic` | [Tectonic](https://modrinth.com/project/tectonic): bigger mountains and terrain shapes (beta). Can't be combined with Terralith: Tectonic 3.1 marks it incompatible |
 | `worldgen/biomes-o-plenty` | [Biomes O' Plenty](https://modrinth.com/project/biomes-o-plenty) (beta) |
 | `dimensions` | [Incendium](https://modrinth.com/project/incendium) (Nether, alpha) and [Nullscape](https://modrinth.com/project/nullscape) (End) |
 | `structures` | [Dungeons and Taverns](https://modrinth.com/project/dungeons-and-taverns), [Towns and Towers](https://modrinth.com/project/towns-and-towers), [Explorify](https://modrinth.com/project/explorify) |
