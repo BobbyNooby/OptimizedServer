@@ -45,5 +45,6 @@ modrinth:voxy-server-side
 modrinth:easywhitelist
 
 # World generation
-modrinth:tectonic
+# 3.1 betas mark Terralith as incompatible; 3.0.x is the stable line
+modrinth:tectonic@3.0.32-fabric-26.3
 modrinth:lithostitched
