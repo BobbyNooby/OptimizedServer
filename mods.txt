@@ -1,0 +1,39 @@
+# Mods for OptimizedServer (Minecraft 26.3 / Fabric).
+# Loaded by fetch_mods.py — jars land in ./mods/ and are gitignored.
+#
+#   modrinth:<slug>[@<version>]      newest (or pinned) Fabric build for 26.3
+#   github:<owner>/<repo>[@<tag>]    .jar asset(s) from that GitHub release
+#
+# Pin with @<version> for reproducibility, or omit it to always take the newest
+# compatible build. Blank lines and #comments are ignored.
+
+modrinth:fabric-api
+
+# Optimization / performance
+modrinth:lithium
+modrinth:c2me-fabric
+modrinth:scalablelux
+modrinth:vmp-fabric
+modrinth:ferrite-core
+modrinth:krypton
+modrinth:zfastnoise
+modrinth:structure-layout-optimizer
+modrinth:railoptimization@2.0
+modrinth:chunky
+modrinth:disable-portal-checks
+modrinth:recipecooldown
+
+# Dependencies of the mods above
+modrinth:resourceful-config
+modrinth:zconfig
+
+# Voice
+modrinth:simple-voice-chat
+modrinth:sound-physics-remastered
+modrinth:voice-chat-interaction
+
+# Rendering / LOD
+modrinth:voxy-server-side
+
+# Access
+modrinth:easywhitelist
